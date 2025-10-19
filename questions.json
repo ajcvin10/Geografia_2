@@ -1,0 +1,344 @@
+[
+  {
+    "id": "q1",
+    "pergunta": "A escala gráfica apresentada na imagem corresponde a qual escala numérica?",
+    "opcoes": [
+      "1:2.000.000",
+      "1:200.000",
+      "1:20.000.000",
+      "1:8.000.000",
+      "1:40.000.000",
+      "1:200",
+      "1:80.000",
+      "1:2.000"
+    ],
+    "respostaCorreta": "1:20.000.000",
+    "imagem": "escala-grafica.png",
+    "explanation": "Na escala gráfica, cada 1 cm representa 200 km. Para converter para escala numérica, transformamos 200 km em centímetros: 200 km = 200.000 metros = 20.000.000 cm. Assim, a escala numérica é 1:20.000.000.",
+    "feedback_correct_gif": "./assets/gifs/correct.gif",
+    "feedback_incorrect_gif": "./assets/gifs/incorrect.gif"
+  },
+  {
+    "id": "q2",
+    "pergunta": "Em um mapa com escala 1:35.000.000, duas cidades estão distantes 5,7 cm. Qual a distância real entre as duas cidades, em quilômetros?",
+    "opcoes": [
+      "1.995 km",
+      "1.785 km",
+      "2.050 km",
+      "199,5 km",
+      "19950 km",
+      "350 km",
+      "57 km",
+      "1.500 km"
+    ],
+    "respostaCorreta": "1.995 km",
+    "imagem": "mapa-cidades-escalas.png",
+    "explanation": "A escala 1:35.000.000 significa que 1 cm no mapa equivale a 35.000.000 cm na realidade. Convertendo 35.000.000 cm para km: 35.000.000 cm = 350.000 metros = 350 km. Então, 1 cm = 350 km. Para 5,7 cm: 5,7 cm * 350 km/cm = 1.995 km.",
+    "feedback_correct_gif": "./assets/gifs/correct.gif",
+    "feedback_incorrect_gif": "./assets/gifs/incorrect.gif"
+  },
+  {
+    "id": "q3",
+    "pergunta": "Observando o mapa com atenção (utilize a escala 1:25.000.000). A distância no mapa entre Campinas e Campo Grande é de 3,5 cm. Qual é a distância real em quilômetros entre estas duas cidades?",
+    "opcoes": [
+      "87,5 km",
+      "875 km",
+      "750 km",
+      "1.050 km",
+      "8750 km",
+      "250 km",
+      "35 km",
+      "500 km"
+    ],
+    "respostaCorreta": "875 km",
+    "imagem": "mapa-cidades-escalas.png",
+    "explanation": "A escala 1:25.000.000 significa que 1 cm no mapa equivale a 25.000.000 cm na realidade. Convertendo 25.000.000 cm para km: 25.000.000 cm = 250.000 metros = 250 km. Então, 1 cm = 250 km. Para 3,5 cm: 3,5 cm * 250 km/cm = 875 km.",
+    "feedback_correct_gif": "./assets/gifs/correct.gif",
+    "feedback_incorrect_gif": "./assets/gifs/incorrect.gif"
+  },
+  {
+    "id": "q4",
+    "pergunta": "No mesmo mapa da questão anterior, com escala 1:25.000.000, qual a distância real em quilômetros entre Campinas e Belo Horizonte, se no mapa elas estão a 2 cm de distância?",
+    "opcoes": [
+      "250 km",
+      "400 km",
+      "500 km",
+      "600 km",
+      "25 km",
+      "5000 km",
+      "200 km",
+      "750 km"
+    ],
+    "respostaCorreta": "500 km",
+    "imagem": "mapa-cidades-escalas.png",
+    "explanation": "Com 1 cm = 250 km na escala 1:25.000.000, 2 cm representam 500 km na realidade. (Livro 6 de set. de 2025, Página 67)",
+    "feedback_correct_gif": "./assets/gifs/correct.gif",
+    "feedback_incorrect_gif": "./assets/gifs/incorrect.gif"
+  },
+  {
+    "id": "q5",
+    "pergunta": "Com base em um mapa de fusos horários como o 'Mapa-Múndi de Fusos Globais', quando são 18h do dia 13/10 em Londres (UTC+0), que horas e dia serão em Brasília (UTC-3)?",
+    "opcoes": [
+      "18h do dia 13/10",
+      "21h do dia 13/10",
+      "15h do dia 13/10",
+      "12h do dia 13/10",
+      "15h do dia 14/10",
+      "21h do dia 14/10",
+      "17h do dia 13/10",
+      "16h do dia 13/10"
+    ],
+    "respostaCorreta": "15h do dia 13/10",
+    "imagem": "mapa-mundi-fusos-global.png",
+    "explanation": "Brasília (UTC-3) está 3 horas ATRÁS de Londres (UTC+0). Se em Londres são 18h, em Brasília serão 18h - 3h = 15h. O dia permanece o mesmo.",
+    "feedback_correct_gif": "./assets/gifs/correct.gif",
+    "feedback_incorrect_gif": "./assets/gifs/incorrect.gif"
+  },
+  {
+    "id": "q6",
+    "pergunta": "Usando o 'Mapa-Múndi de Fusos Globais', que horas e dia serão em Sydney (UTC+10) se em Londres (UTC+0) são 18h do dia 13/10?",
+    "opcoes": [
+      "18h do dia 13/10",
+      "08h do dia 13/10",
+      "04h do dia 14/10",
+      "05h do dia 14/10",
+      "06h do dia 14/10",
+      "07h do dia 14/10",
+      "10h do dia 13/10",
+      "22h do dia 13/10"
+    ],
+    "respostaCorreta": "04h do dia 14/10",
+    "imagem": "mapa-mundi-fusos-global.png",
+    "explanation": "Sydney (UTC+10) está 10 horas ADIANTE de Londres (UTC+0). Se em Londres são 18h, em Sydney serão 18h + 10h = 28h. Isso significa 04h do DIA SEGUINTE, ou seja, 04h do dia 14/10.",
+    "feedback_correct_gif": "./assets/gifs/correct.gif",
+    "feedback_incorrect_gif": "./assets/gifs/incorrect.gif"
+  },
+  {
+    "id": "q7",
+    "pergunta": "Com base no 'Mapa-Múndi de Fusos Globais', são 15h do dia 13/10 em Miami (considerando UTC-4). Que horas e dia serão em Tóquio (UTC+9)?",
+    "opcoes": [
+      "15h do dia 13/10",
+      "02h do dia 14/10",
+      "04h do dia 14/10",
+      "06h do dia 14/10",
+      "01h do dia 14/10",
+      "18h do dia 13/10",
+      "00h do dia 14/10",
+      "03h do dia 14/10"
+    ],
+    "respostaCorreta": "04h do dia 14/10",
+    "imagem": "mapa-mundi-fusos-global.png",
+    "explanation": "Miami (UTC-4) para Tóquio (UTC+9) tem uma diferença de 9 - (-4) = 13 horas. Tóquio está 13 horas à frente de Miami. Se em Miami são 15h, em Tóquio serão 15h + 13h = 28h. Isso significa 04h do DIA SEGUINTE, ou seja, 04h do dia 14/10.",
+    "feedback_correct_gif": "./assets/gifs/correct.gif",
+    "feedback_incorrect_gif": "./assets/gifs/incorrect.gif"
+  },
+  {
+    "id": "q8",
+    "pergunta": "Com base no 'Mapa de Fusos Horários do Brasil', quando são 8h em Cuiabá (UTC-4), que horas serão em Fortaleza (UTC-3)?",
+    "opcoes": [
+      "07h",
+      "08h",
+      "09h",
+      "10h",
+      "11h",
+      "06h",
+      "12h",
+      "05h"
+    ],
+    "respostaCorreta": "09h",
+    "imagem": "mapa-fusos-brasil.png",
+    "explanation": "Fortaleza (UTC-3) está 1 hora ADIANTE de Cuiabá (UTC-4). Se em Cuiabá são 8h, em Fortaleza serão 8h + 1h = 09h. O dia é o mesmo.",
+    "feedback_correct_gif": "./assets/gifs/correct.gif",
+    "feedback_incorrect_gif": "./assets/gifs/incorrect.gif"
+  },
+  {
+    "id": "q9",
+    "pergunta": "Um avião sai do Rio de Janeiro (UTC-3) às 15h do dia 13/10 com destino a Paris (UTC+1). A viagem teve duração de 9 horas. Em que dia e horas o avião pousou em Paris? Use o 'Mapa-Múndi de Fusos Globais' para auxiliar.",
+    "opcoes": [
+      "19h do dia 13/10",
+      "00h do dia 14/10",
+      "02h do dia 14/10",
+      "04h do dia 14/10",
+      "05h do dia 14/10",
+      "03h do dia 14/10",
+      "01h do dia 14/10",
+      "06h do dia 14/10"
+    ],
+    "respostaCorreta": "04h do dia 14/10",
+    "imagem": "mapa-mundi-fusos-global.png",
+    "explanation": "1. Horário de partida no Rio: 15h do dia 13/10 (UTC-3).\n2. Diferença de fuso horário Rio (UTC-3) para Paris (UTC+1): Paris está 4 horas ADIANTE do Rio.\n3. Horário equivalente de partida em Paris: 15h + 4h = 19h do dia 13/10.\n4. Duração da viagem: 9 horas.\n5. Horário de chegada em Paris: 19h + 9h = 28h do dia 13/10. Isso equivale a 04h do DIA SEGUINTE, ou seja, 04h do dia 14/10.",
+    "feedback_correct_gif": "./assets/gifs/correct.gif",
+    "feedback_incorrect_gif": "./assets/gifs/incorrect.gif"
+  },
+  {
+    "id": "q10",
+    "pergunta": "Observe a representação dos meridianos na imagem 'Globo Terrestre com Meridianos Destacados'. Uma cidade A está localizada a 30° Leste e uma cidade B está localizada a 15° Oeste. Considerando que a Terra gira 15° a cada hora, qual é a diferença total de fuso horário entre as duas cidades, e que horas são na cidade A se na cidade B são 10h da manhã?",
+    "opcoes": [
+      "1 hora, 11h",
+      "2 horas, 12h",
+      "3 horas, 13h",
+      "4 horas, 14h",
+      "1 hora, 9h",
+      "2 horas, 8h",
+      "3 horas, 7h",
+      "4 horas, 6h"
+    ],
+    "respostaCorreta": "3 horas, 13h",
+    "imagem": "globo-meridianos-longitude.png",
+    "explanation": "A diferença total de longitude é 30° (Leste) + 15° (Oeste) = 45°. Como a Terra gira 15° por hora, a diferença de tempo é 45° / 15°/hora = 3 horas. A cidade A (Leste) está à frente. Se na cidade B são 10h, na cidade A são 10h + 3h = 13h.",
+    "feedback_correct_gif": "./assets/gifs/correct.gif",
+    "feedback_incorrect_gif": "./assets/gifs/incorrect.gif"
+  },
+  {
+    "id": "q11",
+    "pergunta": "Analisando o 'Mapa-Múndi com Linha Internacional da Data (LID) em Destaque', um navio parte de um ponto A, a leste da Linha Internacional da Data (LID), no dia 15 de janeiro. Ele atravessa a LID para o oeste, chegando ao ponto B. Se ele cruzou a linha exatamente à meia-noite (00:00h) do dia 15 de janeiro (no ponto A), que dia e horário seria imediatamente após a travessia no ponto B, considerando que ambos os pontos estão no mesmo fuso horário em relação ao UTC?",
+    "opcoes": [
+      "00:00h do dia 14 de janeiro",
+      "12:00h do dia 14 de janeiro",
+      "23:59h do dia 15 de janeiro",
+      "00:00h do dia 15 de janeiro",
+      "00:00h do dia 16 de janeiro",
+      "12:00h do dia 16 de janeiro",
+      "00:00h do dia 17 de janeiro",
+      "12:00h do dia 17 de janeiro"
+    ],
+    "respostaCorreta": "00:00h do dia 16 de janeiro",
+    "imagem": "mapa-mundi-linha-data.png",
+    "explanation": "Ao cruzar a Linha Internacional da Data (LID) de Leste para Oeste, 'ganha-se' um dia. Portanto, se era 00:00h do dia 15 de janeiro imediatamente antes da travessia, torna-se 00:00h do dia 16 de janeiro imediatamente após a travessia.",
+    "feedback_correct_gif": "./assets/gifs/correct.gif",
+    "feedback_incorrect_gif": "./assets/gifs/incorrect.gif"
+  },
+  {
+    "id": "q12",
+    "pergunta": "Consultando a 'Tabela de Cidades e Fusos Horários', se em Londres (UTC+0) são 14h de uma terça-feira, que horas e dia serão no Cairo (UTC+2)?",
+    "opcoes": [
+      "12h de terça-feira",
+      "14h de terça-feira",
+      "16h de terça-feira",
+      "18h de terça-feira",
+      "14h de quarta-feira",
+      "16h de quarta-feira",
+      "12h de segunda-feira",
+      "18h de segunda-feira"
+    ],
+    "respostaCorreta": "16h de terça-feira",
+    "imagem": "tabela-cidades-fusos.png",
+    "explanation": "O Cairo (UTC+2) está 2 horas à frente de Londres (UTC+0). Assim, 14h + 2h = 16h. O dia permanece o mesmo.",
+    "feedback_correct_gif": "./assets/gifs/correct.gif",
+    "feedback_incorrect_gif": "./assets/gifs/incorrect.gif"
+  },
+  {
+    "id": "q13",
+    "pergunta": "Consultando a 'Tabela de Cidades e Fusos Horários', se em Londres (UTC+0) são 14h de uma terça-feira, que horas e dia serão em Nova York (UTC-5)?",
+    "opcoes": [
+      "19h de terça-feira",
+      "14h de terça-feira",
+      "9h de terça-feira",
+      "4h de terça-feira",
+      "9h de quarta-feira",
+      "19h de segunda-feira",
+      "4h de segunda-feira",
+      "14h de segunda-feira"
+    ],
+    "respostaCorreta": "9h de terça-feira",
+    "imagem": "tabela-cidades-fusos.png",
+    "explanation": "Nova York (UTC-5) está 5 horas atrás de Londres (UTC+0). Assim, 14h - 5h = 9h. O dia permanece o mesmo.",
+    "feedback_correct_gif": "./assets/gifs/correct.gif",
+    "feedback_incorrect_gif": "./assets/gifs/incorrect.gif"
+  },
+  {
+    "id": "q14",
+    "pergunta": "Consultando a 'Tabela de Cidades e Fusos Horários', se em Londres (UTC+0) são 14h de uma terça-feira, que horas e dia serão em Tóquio (UTC+9)?",
+    "opcoes": [
+      "05h de terça-feira",
+      "14h de terça-feira",
+      "23h de terça-feira",
+      "05h de quarta-feira",
+      "14h de quarta-feira",
+      "23h de quarta-feira",
+      "05h de segunda-feira",
+      "14h de segunda-feira"
+    ],
+    "respostaCorreta": "23h de terça-feira",
+    "imagem": "tabela-cidades-fusos.png",
+    "explanation": "Tóquio (UTC+9) está 9 horas à frente de Londres (UTC+0). Assim, 14h + 9h = 23h. O dia permanece o mesmo.",
+    "feedback_correct_gif": "./assets/gifs/correct.gif",
+    "feedback_incorrect_gif": "./assets/gifs/incorrect.gif"
+  },
+  {
+    "id": "q15",
+    "pergunta": "Um voo parte de São Paulo (UTC-3) às 22h do dia 5 de março com destino a Madrid (UTC+1). A duração total do voo é de 10 horas. Em que dia e hora local o avião pousará em Madrid? Utilize o 'Mapa-Múndi de Fusos Globais' para referência.",
+    "opcoes": [
+      "08h do dia 5 de março",
+      "12h do dia 5 de março",
+      "02h do dia 6 de março",
+      "08h do dia 6 de março",
+      "12h do dia 6 de março",
+      "16h do dia 6 de março",
+      "02h do dia 7 de março",
+      "12h do dia 7 de março"
+    ],
+    "respostaCorreta": "12h do dia 6 de março",
+    "imagem": "mapa-mundi-fusos-global.png",
+    "explanation": "1. Horário de partida em São Paulo: 22h do dia 5 de março (UTC-3).\n2. Diferença de fuso horário: Madrid (UTC+1) está 4 horas à frente de São Paulo (UTC-3).\n3. Horário de partida equivalente em Madrid: 22h (SP) + 4h (diferença) = 26h, que é 02h do dia 6 de março em Madrid.\n4. Duração do voo: 10 horas.\n5. Horário de chegada em Madrid: 02h + 10h = 12h do dia 6 de março.",
+    "feedback_correct_gif": "./assets/gifs/correct.gif",
+    "feedback_incorrect_gif": "./assets/gifs/incorrect.gif"
+  },
+  {
+    "id": "q16",
+    "pergunta": "Um voo sai de Frankfurt (UTC+1) às 9h da manhã do dia 20 de agosto, com destino ao Rio de Janeiro (UTC-3). A duração da viagem é de 12 horas. Em que dia e hora local o avião chegará ao Rio de Janeiro? Utilize o 'Mapa-Múndi de Fusos Globais' para referência.",
+    "opcoes": [
+      "01h do dia 20 de agosto",
+      "05h do dia 20 de agosto",
+      "13h do dia 20 de agosto",
+      "17h do dia 20 de agosto",
+      "21h do dia 20 de agosto",
+      "01h do dia 21 de agosto",
+      "05h do dia 21 de agosto",
+      "17h do dia 21 de agosto"
+    ],
+    "respostaCorreta": "17h do dia 20 de agosto",
+    "imagem": "mapa-mundi-fusos-global.png",
+    "explanation": "1. Horário de partida em Frankfurt: 9h do dia 20 de agosto (UTC+1).\n2. Diferença de fuso horário: Rio de Janeiro (UTC-3) está 4 horas atrás de Frankfurt (UTC+1).\n3. Horário de partida equivalente no Rio: 9h (Frankfurt) - 4h (diferença) = 5h do dia 20 de agosto no Rio.\n4. Duração do voo: 12 horas.\n5. Horário de chegada no Rio: 5h + 12h = 17h do dia 20 de agosto.",
+    "feedback_correct_gif": "./assets/gifs/correct.gif",
+    "feedback_incorrect_gif": "./assets/gifs/incorrect.gif"
+  },
+  {
+    "id": "q17",
+    "pergunta": "Observe o 'Mapa de Fusos Horários Irregulares do Brasil'. Por que os limites dos fusos horários muitas vezes não seguem linhas retas dos meridianos, sendo, na prática, irregulares?",
+    "opcoes": [
+      "Para acompanhar as correntes marítimas e fluviais.",
+      "Devido às variações de temperatura e pressão atmosférica.",
+      "Por conveniência política, social e econômica, alinhando-se a fronteiras de países ou estados.",
+      "Para evitar a formação de ilhas de calor nas cidades.",
+      "Em função da altitude do terreno e do relevo montanhoso.",
+      "Para otimizar a distribuição de energia elétrica.",
+      "Pela influência das marés nos litorais.",
+      "Para seguir as rotas de migração de aves e animais."
+    ],
+    "respostaCorreta": "Por conveniência política, social e econômica, alinhando-se a fronteiras de países ou estados.",
+    "imagem": "mapa-fusos-irregulares.png",
+    "explanation": "Os fusos horários são adaptados para seguir limites políticos, sociais e econômicos (fronteiras de estados, países ou ilhas) a fim de evitar que uma mesma área geográfica, como uma cidade ou estado, tenha múltiplos horários, o que causaria confusão e dificuldades administrativas.",
+    "feedback_correct_gif": "./assets/gifs/correct.gif",
+    "feedback_incorrect_gif": "./assets/gifs/incorrect.gif"
+  },
+  {
+    "id": "q18",
+    "pergunta": "A China, um país de vasta extensão leste-oeste, adota um único fuso horário para todo o seu território, o Horário Padrão de Pequim. Com base no 'Mapa Político da China', qual das alternativas abaixo apresenta uma desvantagem significativa dessa política de fuso horário único?",
+    "opcoes": [
+      "Simplificação das comunicações e transporte interno.",
+      "Maior facilidade na coordenação de atividades nacionais.",
+      "Uniformidade no horário comercial e bancário em todo o país.",
+      "Dificuldade na agricultura devido a horários de luz natural inadequados nas extremidades do país.",
+      "Redução nos custos de infraestrutura de telecomunicações.",
+      "Promoção de um maior senso de unidade nacional.",
+      "Facilitação do turismo interno ao evitar mudanças de horário.",
+      "Minimização dos efeitos do jet lag em viagens domésticas."
+    ],
+    "respostaCorreta": "Dificuldade na agricultura devido a horários de luz natural inadequados nas extremidades do país.",
+    "imagem": "mapa-china.png",
+    "explanation": "Em um país tão grande, um fuso horário único significa que nas extremidades leste e oeste, o nascer e pôr do sol podem ocorrer em horários de relógio muito diferentes do meio-dia solar real. Isso pode afetar atividades que dependem da luz natural, como a agricultura, levando a jornadas de trabalho em horários 'artificiais' e impacto no ritmo biológico das pessoas.",
+    "feedback_correct_gif": "./assets/gifs/correct.gif",
+    "feedback_incorrect_gif": "./assets/gifs/incorrect.gif"
+  }
+]

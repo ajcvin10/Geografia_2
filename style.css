@@ -1,0 +1,389 @@
+/* style.css */
+
+/* Importação da fonte Poppins, já presente no seu HTML */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+/* DEFINIÇÃO DE VARIÁVEIS CSS (CUSTOM PROPERTIES) */
+/* Facilita a manutenção e futuras mudanças de tema */
+:root {
+    /* Cores Primárias e Secundárias */
+    --primary-color: #007bff;          /* Azul vibrante para destaque e botões principais */
+    --primary-dark: #0056b3;           /* Azul mais escuro para hover de botões principais */
+    --secondary-color: #6c757d;        /* Cinza para texto secundário e bordas neutras */
+
+    /* Cores de Fundo */
+    --background-dark: #1a1a1a;        /* Fundo principal da página (quase preto) */
+    --container-bg: #2c2c2c;           /* Fundo do container do quiz (cinza escuro) */
+    --option-bg-default: #3b3b3b;      /* Fundo padrão dos botões de opção */
+    --option-hover-bg: #4a4a4a;        /* Fundo hover dos botões de opção */
+    --progress-bar-bg: #4f4f4f;        /* Fundo da barra de progresso (adicionado) */
+    --progress-bar-fill: var(--primary-color); /* Cor de preenchimento da barra de progresso (adicionado) */
+
+    /* Cores de Texto */
+    --text-light: #e0e0e0;             /* Texto claro padrão (geral) */
+    --text-lighter: #f0f0f0;           /* Texto mais claro para títulos e destaque */
+    --text-muted: #a0a0a0;             /* Texto muted para informações secundárias (ex: contador) */
+
+    /* Cores de Feedback (Sucesso/Erro) */
+    --success-color: #28a745;          /* Verde para acerto */
+    --success-bg-light: #d4edda;       /* Fundo claro para feedback de sucesso */
+    --success-border-light: #c3e6cb;   /* Borda clara para feedback de sucesso */
+    --error-color: #dc3545;            /* Vermelho para erro */
+    --error-bg-light: #f8d7da;         /* Fundo claro para feedback de erro */
+    --error-border-light: #f5c6cb;     /* Borda clara para feedback de erro */
+
+    /* Cores de Borda */
+    --option-border-default: #555;     /* Borda padrão dos botões de opção */
+
+    /* Sombras */
+    --shadow-light: rgba(0, 0, 0, 0.4); /* Sombra para o container principal */
+    --shadow-btn-hover: rgba(0, 0, 0, 0.2); /* Sombra para botões em hover */
+
+    /* Espaçamentos e Medidas (para consistência) */
+    --border-radius-sm: 8px;           /* Raio de borda pequeno (adicionado) */
+    --border-radius-md: 12px;          /* Raio de borda médio (adicionado) */
+}
+
+/* -------------------------------------- */
+/* ESTILOS GERAIS DO BODY E RESET BÁSICO */
+/* -------------------------------------- */
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 20px; /* Adiciona um padding externo para o quiz-container não colar nas bordas */
+    background-color: var(--background-dark);
+    color: var(--text-light);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh; /* Garante que o body ocupa a altura total da viewport */
+    box-sizing: border-box; /* Inclui padding e borda no cálculo da largura/altura */
+}
+
+/* -------------------------------------- */
+/* CONTAINER PRINCIPAL DO QUIZ */
+/* -------------------------------------- */
+.quiz-container {
+    background-color: var(--container-bg);
+    padding: 30px;
+    border-radius: var(--border-radius-md); /* Usando variável */
+    box-shadow: 0 8px 16px var(--shadow-light);
+    width: 100%;
+    max-width: 600px; /* Largura máxima para o quiz */
+    text-align: center; /* Centraliza o conteúdo dentro do container */
+}
+
+/* -------------------------------------- */
+/* TIPOGRAFIA */
+/* -------------------------------------- */
+h1 {
+    color: var(--primary-color);
+    margin-bottom: 20px;
+    font-size: 2.2em;
+    font-weight: 700; /* Mais destaque para o título principal */
+}
+
+h2 { /* Estilo aplicado a #question-text no HTML */
+    color: var(--text-lighter);
+    margin-bottom: 15px;
+    font-size: 1.5em;
+    font-weight: 600;
+    line-height: 1.5; /* Melhor legibilidade para o texto da pergunta */
+}
+
+p { /* Estilo geral para parágrafos, útil para telas de início/fim */
+    font-size: 1.1em;
+    line-height: 1.6;
+    color: var(--text-light);
+    margin-bottom: 15px;
+}
+
+/* -------------------------------------- */
+/* ELEMENTOS DO QUIZ - HEADER E PROGRESSO */
+/* -------------------------------------- */
+#quiz-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center; /* Alinha verticalmente os itens do header */
+    margin-bottom: 20px;
+    font-weight: 600;
+    color: var(--text-muted);
+    font-size: 0.95em;
+}
+
+/* Barra de progresso (adicionado) */
+.progress-bar-container {
+    width: 100%;
+    background-color: var(--progress-bar-bg);
+    border-radius: var(--border-radius-sm); /* Usando variável */
+    height: 8px; /* Altura da barra */
+    margin-top: 15px; /* Espaço abaixo do header */
+    margin-bottom: 25px; /* Espaço antes da área da pergunta */
+    overflow: hidden; /* Garante que o preenchimento não "saia" da borda */
+}
+
+.progress-bar-fill {
+    height: 100%;
+    width: 0%; /* Largura inicial (0% a 100% via JS) */
+    background-color: var(--progress-bar-fill);
+    border-radius: var(--border-radius-sm); /* Usando variável */
+    transition: width 0.4s ease-in-out; /* Animação suave no preenchimento */
+}
+
+/* -------------------------------------- */
+/* ÁREA DA PERGUNTA */
+/* -------------------------------------- */
+.question-area { /* Renomeado de #question-area para .question-area para compatibilidade com o HTML */
+    position: relative;
+    /* margin-bottom é agora gerenciado por h2 e .progress-bar-container */
+}
+
+#question-image {
+    max-width: 100%;
+    height: auto;
+    border-radius: var(--border-radius-sm); /* Usando variável */
+    display: block;
+    margin: 0 auto 25px auto; /* Centraliza a imagem e adiciona margem inferior */
+    box-shadow: 0 4px 8px var(--shadow-light);
+}
+
+/* -------------------------------------- */
+/* BOTÕES DE OPÇÃO */
+/* -------------------------------------- */
+.options-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    margin-top: 20px;
+    align-items: stretch; /* Garante que os botões tenham a mesma altura */
+    justify-items: stretch;
+}
+
+.option-button {
+    background-color: var(--option-bg-default);
+    color: var(--text-light);
+    border: 1px solid var(--option-border-default);
+    border-radius: var(--border-radius-sm); /* Usando variável */
+    padding: 12px 15px;
+    font-size: 1em;
+    cursor: pointer;
+    transition: background-color 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease, transform 0.1s ease; /* Adicionado transform */
+    text-align: center;
+    width: 100%;
+    word-wrap: break-word; /* Garante que o texto longo quebre a linha */
+    min-height: 50px; /* Altura mínima para botões com pouco texto (adicionado) */
+    display: flex; /* Para centralizar o texto verticalmente (adicionado) */
+    align-items: center; /* Para centralizar o texto verticalmente (adicionado) */
+    justify-content: center; /* Para centralizar o texto horizontalmente (adicionado) */
+}
+
+.option-button:hover:not(:disabled) {
+    background-color: var(--option-hover-bg);
+    border-color: var(--primary-color);
+    box-shadow: 0 2px 4px var(--shadow-btn-hover);
+    transform: translateY(-1px); /* Pequeno efeito de elevação (adicionado) */
+}
+
+/* ESTILOS DE FOCO PARA ACESSIBILIDADE */
+.option-button:focus:not(:disabled),
+.action-button:focus {
+    outline: 2px solid var(--primary-color);
+    outline-offset: 3px;
+    box-shadow: 0 0 0 4px rgba(0, 123, 255, 0.25);
+}
+
+/* Estilos para feedback dos botões */
+.option-button:disabled {
+    cursor: not-allowed;
+    opacity: 0.7;
+    transform: none; /* Remove o efeito de hover se estiver desabilitado */
+}
+
+/* 1. Resposta CORRETA (sempre verde, seja ela a escolhida ou não) */
+.option-button.correct {
+    background-color: var(--success-color);
+    color: white;
+    border-color: var(--success-color);
+    box-shadow: 0 0 10px rgba(40, 167, 69, 0.5);
+}
+
+/* 2. Resposta SELECIONADA pelo usuário, mas que é INCORRETA (vermelha) */
+.option-button.selected:not(.correct) {
+    background-color: var(--error-color);
+    color: white;
+    border-color: var(--error-color);
+    box-shadow: 0 0 10px rgba(220, 53, 69, 0.5);
+}
+
+/* -------------------------------------- */
+/* ÁREA DE FEEDBACK (CORRETO/INCORRETO) */
+/* -------------------------------------- */
+#feedback-area {
+    padding: 15px;
+    border-radius: var(--border-radius-sm); /* Usando variável */
+    margin-top: 25px; /* Ajustado para maior espaçamento */
+    text-align: center;
+    font-size: 1.1em;
+    font-weight: 600;
+    background-color: var(--container-bg); /* Inicialmente neutro */
+    border: 1px solid var(--option-border-default); /* Borda neutra */
+    color: var(--text-light); /* Cor do texto padrão */
+    transition: background-color 0.3s ease, border-color 0.3s ease, color 0.3s ease; /* Transição suave (adicionado) */
+}
+
+/* Classes para feedback dinâmico (serão adicionadas/removidas via JS) */
+#feedback-area.correct-feedback {
+    background-color: var(--success-bg-light);
+    border-color: var(--success-border-light);
+    color: var(--success-color);
+}
+
+#feedback-area.incorrect-feedback {
+    background-color: var(--error-bg-light);
+    border-color: var(--error-border-light);
+    color: var(--error-color);
+}
+
+#feedback-text {
+    margin-top: 5px; /* Pequeno ajuste no espaçamento interno */
+    margin-bottom: 0;
+}
+
+#feedback-gif {
+    max-width: 150px;
+    height: auto;
+    margin: 10px auto 0 auto; /* Centraliza e adiciona margem superior */
+    pointer-events: none;
+    display: block;
+}
+
+/* -------------------------------------- */
+/* BOTÕES DE AÇÃO (PRÓXIMO, REINICIAR, COMEÇAR) */
+/* -------------------------------------- */
+.action-button {
+    background-color: var(--primary-color);
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: var(--border-radius-sm); /* Usando variável */
+    cursor: pointer;
+    font-size: 1.1em;
+    font-weight: 600; /* Mais destaque */
+    transition: background-color 0.3s ease, transform 0.2s ease, box-shadow 0.2s ease; /* Adicionado box-shadow */
+    margin-top: 25px; /* Espaço acima do botão */
+    display: inline-block;
+    min-width: 150px; /* Largura mínima para botões de ação (adicionado) */
+}
+
+.action-button:hover {
+    background-color: var(--primary-dark);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px var(--shadow-btn-hover);
+}
+
+.action-button:disabled { /* Estilo para botões de ação desabilitados (adicionado) */
+    background-color: var(--secondary-color);
+    cursor: not-allowed;
+    opacity: 0.8;
+    transform: none;
+    box-shadow: none;
+}
+
+/* -------------------------------------- */
+/* TELAS DE INÍCIO E FIM DO QUIZ */
+/* -------------------------------------- */
+.screen {
+    width: 100%;
+    text-align: center;
+}
+
+#start-screen p, #end-screen p { /* Estilo para parágrafos em telas de início/fim */
+    font-size: 1.1em;
+    margin-bottom: 25px;
+    color: var(--text-muted);
+}
+
+#final-score {
+    font-size: 2.5em;
+    font-weight: 700;
+    color: var(--primary-color);
+    margin-top: 20px;
+    margin-bottom: 30px;
+    display: block; /* Garante que o score tenha sua própria linha */
+}
+
+/* -------------------------------------- */
+/* CLASSES UTILITÁRIAS */
+/* -------------------------------------- */
+.hidden {
+    display: none !important;
+}
+
+/* -------------------------------------- */
+/* RESPONSIVIDADE PARA TELAS MENORES */
+/* -------------------------------------- */
+@media (max-width: 480px) {
+    body {
+        padding: 15px; /* Reduz o padding do body em telas menores */
+    }
+
+    .quiz-container {
+        padding: 20px;
+        border-radius: var(--border-radius-sm); /* Usando variável */
+    }
+
+    h1 {
+        font-size: 1.8em;
+    }
+
+    h2 {
+        font-size: 1.3em;
+    }
+
+    .options-grid {
+        grid-template-columns: 1fr; /* Em telas muito pequenas, uma coluna */
+        gap: 10px;
+        margin-top: 15px;
+    }
+
+    .option-button {
+        padding: 10px 12px;
+        font-size: 0.95em;
+        min-height: 45px;
+    }
+
+    .action-button {
+        padding: 10px 20px;
+        font-size: 1em;
+        margin-top: 20px;
+        min-width: 120px;
+    }
+
+    #feedback-area {
+        padding: 12px;
+        font-size: 1em;
+        margin-top: 20px;
+    }
+
+    #final-score {
+        font-size: 2em;
+    }
+}
+
+/* -------------------------------------- */
+/* RESPONSIVIDADE PARA TABLETS (OPCIONAL) */
+/* -------------------------------------- */
+@media (min-width: 481px) and (max-width: 768px) {
+    .quiz-container {
+        padding: 25px;
+    }
+    h1 {
+        font-size: 2em;
+    }
+    h2 {
+        font-size: 1.4em;
+    }
+    .options-grid {
+        gap: 12px;
+    }
+}
